@@ -1,3 +1,8 @@
+/// Copyright (C) 2025 Jaroslav Mervart
+///
+/// This file is licensed under the GNU General Public License
+/// version 3 or later. See the LICENSE file for details.
+///
 #include <stdio.h>
 /**
  * @file xlogin.c
