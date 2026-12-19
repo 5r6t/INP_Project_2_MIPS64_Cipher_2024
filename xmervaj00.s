@@ -1,3 +1,8 @@
+; Copyright (C) 2024 Jaroslav Mervart
+;
+; This file is licensed under the GNU General Public License
+; version 3 or later. See the LICENSE file for details.
+
 ; Autor reseni: Jaroslav Mervart xmervaj00
 
 ; Projekt 2 - INP 2024
