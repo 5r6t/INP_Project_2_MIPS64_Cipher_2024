@@ -1,13 +1,11 @@
-# Návrh počítačových systémů 2024 - projekt 2
-Name: `Vigenèrova šifra na architektuře MIPS64`
-Points: `max. 10b`
+# Vigenèrs Cipher On MIPS64 Architecture; Design of Computer Systems 2024
 Deadline: `1.12.2024`
 
 ## Goal:
-`porozumět principům zřetězeného zpracování instrukcí v procesorech pomocí vizualizace zřetězené linky procesoru MIPS64.`
+Understand the principles of pipelined instruction processing in processors using a visualization of the MIPS64 processor pipeline.
 
 ## Assignment:
-- program executing slightly changed algorithm of Vigenèrs cipher according to specifications.
+Implement a program executing slightly changed algorithm of Vigenèrs cipher according to specifications.
 
 In MIPS64 assembly language and using the EduMIPS64 simulator, write a program that implements a slightly modified Vigenère cipher algorithm according to the following specification. This is a stream substitution cipher, where encryption consists of replacing each letter in the message with another letter, shifted in the alphabet according to the corresponding letters of the encryption key: 
 	‘a’ shifts by one letter,
@@ -57,4 +55,15 @@ Encrypted text: `ozgfjhdzhjx`
 * Submit through STUDIS. Not compilable/launchable or crashing solutions will receive 0 points. $$\color{red}\text{Plagiarizers will be cleansed by the holy fire.}$$
 ![[EduMIPS64.v1.3.0.-.English.Manual.pdf#page=0]]
 
-# Evaluation 10/10
+# Evaluation
+
+Final result: 10/10 points
+
+## License
+Any files not created by Jaroslav Mervart are governed by their own licenses and must be used accordingly.
+
+This project is licensed under the GNU General Public License v3.0 or later.
+
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (C) 2024 Jaroslav Mervart
